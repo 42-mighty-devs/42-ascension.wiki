@@ -1,1 +1,0 @@
-[TDZ](https://github.com/42-mighty-devs/42-ascension/wiki/TDZ)
