@@ -15,6 +15,7 @@ wiki 규칙!!
 # sihong
 
 - [[TDZ]]
+- [[디스트럭처링]]
 
 # choolee
 
