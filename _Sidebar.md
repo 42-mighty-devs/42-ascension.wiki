@@ -1,7 +1,7 @@
 [[Home]]
 
-[[ska]]
-[[sihong]]
-[[daeha]]
-[[choolee]]
-[[chansjeo]]
+[[ska]]\n
+[[sihong]]\n
+[[daeha]]\n
+[[choolee]]\n
+[[chansjeo]]\n
