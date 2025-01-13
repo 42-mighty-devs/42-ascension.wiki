@@ -12,7 +12,7 @@ wiki 규칙!!
 
 # sihong
 
-- [[TDZ]]
+## [[TDZ]]
 
 # choolee
 
