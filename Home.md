@@ -1,7 +1,7 @@
 Welcome to the 42-ascension wiki!
 
 Tip)
-1. wiki 페이지에 대한 링크는 대괄호 2개를 겹쳐서 생성할 수 있습니다 ex) [[wiki_page_name]]
+1. wiki 페이지에 대한 링크는 대괄호 2개를 겹쳐서 생성할 수 있습니다.
 2. wiki 공간도 git repository로 취급되어 pull하여 작업하는 것도 가능합니다.
 
 wiki 규칙!!
