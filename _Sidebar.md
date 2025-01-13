@@ -1,4 +1,4 @@
-[[root]]
+[[Home]]
 - [[ska]]
 - [[sihong]]
 - [[daeha]]
