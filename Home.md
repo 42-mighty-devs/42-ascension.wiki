@@ -7,12 +7,14 @@ Tip)
 wiki 규칙!!
 1. wiki 페이지를 새로 작성할 때마다 하단에 위치한 본인의 목차에 링크를 기재해주세요 ex) sihong이 TDZ 페이지를 만들었다 -> sihong 아래에 TDZ 문서 링크 생성.
 
+---
+
 # ska
 
 
 # sihong
 
-## [[TDZ]]
+- [[TDZ]]
 
 # choolee
 
