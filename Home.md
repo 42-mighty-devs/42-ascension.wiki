@@ -9,10 +9,10 @@ wiki 규칙!!
 
 # ska
 
-- [[TDZ]]
 
 # sihong
 
+- [[TDZ]]
 
 # choolee
 
