@@ -5,4 +5,19 @@ Tip)
 2. wiki 공간도 git repository로 취급되어 pull하여 작업하는 것도 가능합니다.
 
 wiki 규칙!!
-1. wiki 페이지를 새로 작성할 때마다 사이드바에 위치한 본인의 목차 문서에 링크를 기재해주세요 ex) sihong이 TDZ 페이지를 만들었다 -> sihong.md 파일에 TDZ 문서 링크 생성.
+1. wiki 페이지를 새로 작성할 때마다 하단에 위치한 본인의 목차에 링크를 기재해주세요 ex) sihong이 TDZ 페이지를 만들었다 -> sihong 아래에 TDZ 문서 링크 생성.
+
+# ska
+
+- [[TDZ]]
+
+# sihong
+
+
+# choolee
+
+
+# daeha
+
+
+# chansjeo
