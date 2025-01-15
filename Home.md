@@ -23,6 +23,7 @@ reference - 모두 함께 보면 좋을 것 같은 링크를 기재해주세요.
 - [HashCorp Vault](https://lean-heat-882.notion.site/HashCorp-Vault-17b17e351b3b809d9d36dafbb5862356)
 - [ModSecurity](https://lean-heat-882.notion.site/ModSecurity-17b17e351b3b801890d3f65e0f8da2fb)
 - [WAF](https://lean-heat-882.notion.site/WAF-17b17e351b3b8081a19ceb63e6b0b4e4)
+- [Endpoint](https://lean-heat-882.notion.site/Endpoint-17c17e351b3b802c8d1afdf2dd9c338a)
 
 
 # sihong
