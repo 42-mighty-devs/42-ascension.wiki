@@ -18,6 +18,7 @@ reference - 모두 함께 보면 좋을 것 같은 링크를 기재해주세요.
 
 [개인 노션 공유 페이지](https://lean-heat-882.notion.site/17b17e351b3b80c785a7dfa39e367320?v=17b17e351b3b80cdbcfd000ca97270c3)
 
+- [Git rebase](https://lean-heat-882.notion.site/Git-Rebase-17d17e351b3b805db83bcee571369fe8)
 - [Git flow](https://lean-heat-882.notion.site/Git-flow-17b17e351b3b80cda01dda10b1d37f52)
 - [GDPR Compliance](https://lean-heat-882.notion.site/GDPR-Compliance-17b17e351b3b80e28d49d85ae08b770a)
 - [HashCorp Vault](https://lean-heat-882.notion.site/HashCorp-Vault-17b17e351b3b809d9d36dafbb5862356)
