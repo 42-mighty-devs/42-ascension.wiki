@@ -43,13 +43,13 @@ _(프론트엔드 기준)꼭 봐야 하는 문서_
 _알면 좋은 것들_
 
 - [디스트럭처링.pdf](https://github.com/user-attachments/files/18469029/default.pdf)
+- [TDZ.pdf](https://github.com/user-attachments/files/18469040/TDZ.pdf)
 
 _시간 남으면 보세요_
 
 - [npm.pdf](https://github.com/user-attachments/files/18469038/npm.pdf)
 - [XMLHttpRequest.pdf](https://github.com/user-attachments/files/18469028/XMLHttpRequest.pdf)
 - [제너레이터.pdf](https://github.com/user-attachments/files/18469031/default.pdf)
-- [TDZ.pdf](https://github.com/user-attachments/files/18469040/TDZ.pdf)
 
 # choolee
 
