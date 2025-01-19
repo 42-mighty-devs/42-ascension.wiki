@@ -29,8 +29,27 @@ reference - 모두 함께 보면 좋을 것 같은 링크를 기재해주세요.
 
 # sihong
 
-- [[TDZ]]
-- [[디스트럭처링]]
+_(프론트엔드 기준)꼭 봐야 하는 문서_
+
+- [모듈.pdf](https://github.com/user-attachments/files/18469030/default.pdf)
+- [프로미스.pdf](https://github.com/user-attachments/files/18469032/default.pdf)
+- [Ajax.pdf](https://github.com/user-attachments/files/18469033/Ajax.pdf)
+- [async await.pdf](https://github.com/user-attachments/files/18469034/async.await.pdf)
+- [fetch.pdf](https://github.com/user-attachments/files/18469035/fetch.pdf)
+- [JavaScript 기초.pdf](https://github.com/user-attachments/files/18469036/JavaScript.pdf)
+- [JSON.pdf](https://github.com/user-attachments/files/18469037/JSON.pdf)
+- [REST API.pdf](https://github.com/user-attachments/files/18469039/REST.API.pdf)
+
+_알면 좋은 것들_
+
+- [디스트럭처링.pdf](https://github.com/user-attachments/files/18469029/default.pdf)
+
+_시간 남으면 보세요_
+
+- [npm.pdf](https://github.com/user-attachments/files/18469038/npm.pdf)
+- [XMLHttpRequest.pdf](https://github.com/user-attachments/files/18469028/XMLHttpRequest.pdf)
+- [제너레이터.pdf](https://github.com/user-attachments/files/18469031/default.pdf)
+- [TDZ.pdf](https://github.com/user-attachments/files/18469040/TDZ.pdf)
 
 # choolee
 
