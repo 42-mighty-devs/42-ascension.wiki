@@ -55,6 +55,6 @@ _시간 남으면 보세요_
 
 
 # daeha
-
+- [socket.io](https://haddol7.notion.site/Socket-io-17abcc141867801082cdeabf0d6e1149)
 
 # chansjeo
