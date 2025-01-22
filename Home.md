@@ -30,7 +30,8 @@ reference - 모두 함께 보면 좋을 것 같은 링크를 기재해주세요.
 # sihong
 
 _프론트엔드 페이지 흐름도_
-[페이지 흐름도.excalidraw.md](https://github.com/user-attachments/files/18502450/excalidraw.md)
+
+- [페이지 흐름도.excalidraw.md](https://github.com/user-attachments/files/18502450/excalidraw.md)
 
 _(프론트엔드 기준)꼭 봐야 하는 문서_
 
