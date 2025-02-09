@@ -63,3 +63,4 @@ _시간 남으면 보세요_
 - [socket.io](https://haddol7.notion.site/Socket-io-17abcc141867801082cdeabf0d6e1149)
 
 # chansjeo
+- [django](https://lean-taurus-898.notion.site/django-179b55cd0b0e8021984ad083702192b0?pvs=4)
